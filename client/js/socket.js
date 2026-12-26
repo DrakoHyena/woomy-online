@@ -747,7 +747,7 @@ let socketInit = function() {
                     convert.reader.set(m, 5);
                     const currentFP = Math.max(1, metrics._rendergap / Math.max(1, 1000 / metrics._rendertime));
                     let perFrameAlpha = Math.max(0, .95 / currentFP);
-                    config.movementSmoothing = lerp(config.movementSmoothing, perFrameAlpha, 0.05);
+                    config.movementSmoothing = lerp(config.movementSmoothing, lerp(1, perFrameAlpha, config.movementSmoothingInfluence), 0.1)
                     convert.fastGui();
                     convert.lasers();
                     convert.data();

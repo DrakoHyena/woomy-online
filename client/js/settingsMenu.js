@@ -282,13 +282,13 @@ config.Woomy = (() => {
     new Setting("barChunk", "Bar Stroke Thickness", "number", 4);
     new Setting("fontSizeBoost", "Font Size", "number", 10);
     new Setting("vignetteStrength", "Vignette Strength", "number", 1)
-    /*new Setting("movementSmoothing", "Movement Smoothing", "number", .625, function(v){
+    new Setting("movementSmoothingInfluence", "Movement Smoothing", "number", 1, function(v) {
         this.value = Math.min(1, Math.max(0, v))
         this.update()
-        if(document.getElementById("Woomy_movementSmoothing")){
-            document.getElementById("Woomy_movementSmoothing").value = this.value;
+        if (document.getElementById("Woomy_movementSmoothingInfluence")) {
+            document.getElementById("Woomy_movementSmoothingInfluence").value = this.value;
         }
-    });*/
+    });
     new Setting("fpsCap", "FPS Cap", "number", 1000, value => {
         global._fpscap = 1000 / Math.max(value, 1);
         if (global._fpscap !== global._oldFpsCap) global._sendMessageToClient("Max FPS changed, it may take a few seconds to show any difference.");

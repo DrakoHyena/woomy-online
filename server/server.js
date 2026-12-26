@@ -8809,7 +8809,7 @@ async function startServer(configSuffix, defExports, displyNameOverride, display
                         lastHeartbeat: util.time(),
                         previousScore: 0
                     };
-                    this.inactiveMouseScore = 0;
+                    this.inactiveMouseScore = 50;
                     this._socket.binaryType = "arraybuffer";
                     this._socket.on("message", message => {
                         this.incoming(protocol.decode(message))
