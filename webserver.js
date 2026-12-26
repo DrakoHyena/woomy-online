@@ -381,6 +381,7 @@ wss.on("connection", function connection(ws, req) {
                     console.log("Error updating room information:", err);
                 }
             });
+            ws.on("error", room.removeFromRooms.bind(room));
 
             ws.send(JSON.stringify({ type: "hostRoomId", data: room.id }));
             break;
