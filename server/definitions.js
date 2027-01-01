@@ -25409,6 +25409,1685 @@ defExports.triangleBossTier5 = {
         TYPE: defExports.weirdDualAutoGun2
     }]
 };
+defExports.TK6_Minion_1 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Triskimmer',
+    DANGER: 7,
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 28,
+    BODY: {
+        FOV: 1,
+        SPEED: 1.2,
+        ACCELERATION: .4,
+        HEALTH: 250,
+        SHIELD: 3,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'autospin',
+    GUNS: [{
+        POSITION: [10, 14, -0.5, 9, 0, 60, 0]
+    }, {
+        POSITION: [17, 15, 1, 0, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.hyperMissile2,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [10, 14, -0.5, 9, 0, 180, 0]
+    }, {
+        POSITION: [17, 15, 1, 0, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.hyperMissile2,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [10, 14, -0.5, 9, 0, -60, 0]
+    }, {
+        POSITION: [17, 15, 1, 0, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.hyperMissile2,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }],
+    TURRETS: [{
+        POSITION: [6, 6.5, 0, 0, 361, 1],
+        TYPE: [defExports.steamrollAutoGun, {COLOR: 16}]
+    }, {
+        POSITION: [6, 6.5, 0, 120, 361, 1],
+        TYPE: [defExports.steamrollAutoGun, {COLOR: 16}]
+    }, {
+        POSITION: [6, 6.5, 0, 240, 361, 1],
+        TYPE: [defExports.steamrollAutoGun, {COLOR: 16}]
+    }]
+};
+defExports.TK6_Minion_2 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Trivulcan',
+    DANGER: 7,
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 28,
+    BODY: {
+        FOV: 1,
+        SPEED: 1.2,
+        ACCELERATION: .4,
+        HEALTH: 250,
+        SHIELD: 3,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'autospin',
+    GUNS: [{
+        POSITION: [6, 3, 1, 8, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 3.5, 60, 1 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -3.5, 60, 2 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 7, 60, 3 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -7, 60, 4 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 10.5, 60, 5 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -10.5, 60, 6 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 3.5, 180, 1 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -3.5, 180, 2 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 7, 180, 3 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -7, 180, 4 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 10.5, 180, 5 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -10.5, 180, 6 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 3.5, -60, 1 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -3.5, -60, 2 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 7, -60, 3 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -7, -60, 4 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, 10.5, -60, 5 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 3, 1, 8, -10.5, -60, 6 / 7],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.double_reload, g.more_damage]),
+            TYPE: defExports.bullet
+        }
+    }],
+    TURRETS: [{
+        POSITION: [10, 0, 0, 0, 361, 1],
+        TYPE: [defExports.vulcanAutoGun, {COLOR: 16}]
+    }]
+};
+defExports.TK6_Minion_3 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Trigunfire',
+    DANGER: 7,
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 28,
+    BODY: {
+        FOV: 1.5,
+        SPEED: 2,
+        ACCELERATION: .5,
+        HEALTH: 250,
+        SHIELD: 2,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    GUNS: [{
+        POSITION: [25, 1.8, 1.01, -2.5, 9.35, 0, 0]
+    }, {
+        POSITION: [25, 1.8, 1.01, -2.5, 2.15, 0, 0]
+    }, {
+        POSITION: [.9, 5.6, 1.01, 5.5, 5.75, 0, .025],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 8, 5.75, 0, .05],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 10.5, 5.75, 0, .075],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 13, 5.75, 0, .1],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 15.5, 5.75, 0, .125],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 18, 5.75, 0, .15],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 20.5, 5.75, 0, .175],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 3, 5.75, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.sniper, g.more_power, g.bigger, g.half_reload, g.half_reload]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [25, 1.8, 1.01, -2.5, -2.15, 0, 0]
+    }, {
+        POSITION: [25, 1.8, 1.01, -2.5, -9.35, 0, 0]
+    }, {
+        POSITION: [.9, 5.6, 1.01, 5.5, -5.75, 0, .525],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 8, -5.75, 0, .55],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 10.5, -5.75, 0, .575],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 13, -5.75, 0, .6],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 15.5, -5.75, 0, .625],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 18, -5.75, 0, .65],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 20.5, -5.75, 0, .675],
+        PROPERTIES: railgunProps1
+    }, {
+        POSITION: [.9, 5.6, 1.01, 3, -5.75, 0, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.sniper, g.more_power, g.bigger, g.half_reload, g.half_reload, g.faster, g.faster]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [6, 12, 1.2, 8, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.flank, g.tri, g.thruster, g.double_reload, g.double_reload, g.less_reload, g.more_recoil, g.more_recoil, g.faster, g.faster]),
+            TYPE: defExports.bullet,
+            SKIN: 2
+        }
+    }, {
+        POSITION: [2, 2, 1, 0, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.jump, g.half_recoil, g.less_reload]),
+            TYPE: [defExports.bullet, {
+                ALPHA: 0
+            }]
+        }
+    }],
+    TURRETS: [{
+        POSITION: [9, -10.5, 0, 0, 0, 0],
+        TYPE: [defExports.eggBossCircleProp, {
+            COLOR: 16
+        }]
+    }, {
+        POSITION: [10, 0, 0, 0, 361, 1],
+        TYPE: [defExports.impactorAuto, {COLOR: 16}]
+    }]
+};
+defExports.speedbumpAuto = {
+    LABEL: 'Speedbump',
+    BODY: {
+        FOV: 1.25
+    },
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [3, 12.5, -0.92, 23.5, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.rocketeer, g.less_reload]),
+            TYPE: defExports.floodMissile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [13.25, 11.5, -1.25, 10.25, 0, 0, 0]
+    }, {
+        POSITION: [10.25, 14.375, -1.21, 0, 0, 0, 0]
+    }]
+};
+defExports.TK6_Minion_4 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Trispeedbump',
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 28,
+    BODY: {
+        FOV: 1.5,
+        SPEED: 2,
+        ACCELERATION: .5,
+        HEALTH: 250,
+        SHIELD: 2,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    GUNS: [{
+        POSITION: [12, 12, 1, 0, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.half_reload, g.one_third_reload, g.minion]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [12, 12, 1, 0, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.half_reload, g.one_third_reload, g.minion]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [7, 11, 1.3, 8, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.flank, g.tri, g.thruster, g.rocket_thrust, g.smaller,g.much_more_recoil,g.more_recoil]),
+            TYPE: defExports.bullet,
+            STAT_CALCULATOR: gunCalcNames.thruster
+        }
+    }, {
+        POSITION: [7, 13, 1.3, 6, 0, 180, 1 / 3],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.flank, g.tri, g.thruster, g.rocket_thrust, g.smaller,g.much_more_recoil,g.more_recoil]),
+            TYPE: defExports.bullet,
+            STAT_CALCULATOR: gunCalcNames.thruster
+        }
+    }, {
+        POSITION: [7, 15, 1.3, 4, 0, 180, 2 / 3],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.flank, g.tri, g.thruster, g.rocket_thrust, g.smaller,g.much_more_recoil,g.more_recoil]),
+            TYPE: defExports.bullet,
+            STAT_CALCULATOR: gunCalcNames.thruster
+        }
+    }],
+    TURRETS: [{
+        POSITION: [10, 0, 0, 0, 361, 1],
+        TYPE: defExports.speedbumpAuto
+    }]
+};
+
+defExports.shotgunAuto = {
+    LABEL: 'Shotgun',
+    COLOR: 16,
+    BODY: {
+        FOV: 1.1
+    },
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [4, 3, 1, 11, -3, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.sgun]),
+            TYPE: defExports.bullet,
+            TIMES_TO_FIRE: 3
+        }
+    }, {
+        POSITION: [1, 4, 1, 12, -1, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.sgun]),
+            TYPE: defExports.casing,
+            TIMES_TO_FIRE: 6
+        }
+    }, {
+        POSITION: [15, 14, 1, 6, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.mach, g.sgun, g.fake]),
+            TYPE: defExports.casing
+        }
+    }, {
+        POSITION: [8, 14, -1.3, 4, 0, 0, 0]
+    }]
+};
+defExports.TK6_Minion_5 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Trishotgun',
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 28,
+    BODY: {
+        FOV: 1,
+        SPEED: 1.2,
+        ACCELERATION: .4,
+        HEALTH: 250,
+        SHIELD: 3,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'autospin',
+    GUNS: [{
+        POSITION: [6, 12, 1.25, 6, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.drone, g.half_size]),
+            TYPE: defExports.drone,
+            AUTOFIRE: true,
+            MAX_CHILDREN: 5
+        }
+    }, {
+        POSITION: [6, 12, 1.25, 6, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.drone, g.half_size]),
+            TYPE: defExports.drone,
+            AUTOFIRE: true,
+            MAX_CHILDREN: 5
+        }
+    }, {
+        POSITION: [6, 12, 1.25, 6, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.drone, g.half_size]),
+            TYPE: defExports.drone,
+            AUTOFIRE: true,
+            MAX_CHILDREN: 5
+        }
+    }],
+    TURRETS: [{
+        POSITION: [12, 0, 0, 0, 361, 1],
+        TYPE: defExports.shotgunAuto
+    }]
+};
+defExports.TK6_Minion_6 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Triconstructor',
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 28,
+    BODY: {
+        FOV: 1,
+        SPEED: 1.2,
+        ACCELERATION: .4,
+        HEALTH: 250,
+        SHIELD: 3,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'autospin',
+    GUNS: [{
+        POSITION: [10, 8, 1, 4, 6, 60, 0]
+    }, {
+        POSITION: [1.5, 8, 1.2, 13, 6, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast]),
+            TYPE: defExports.blockTrap,
+            STAT_CALCULATOR: gunCalcNames.trap
+        }
+    }, {
+        POSITION: [10, 8, 1, 4, -6, 60, .5]
+    }, {
+        POSITION: [1.5, 8, 1.2, 13, -6, 60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast]),
+            TYPE: defExports.blockTrap,
+            STAT_CALCULATOR: gunCalcNames.trap
+        }
+    }, {
+        POSITION: [10, 8, 1, 4, 6, 180, 0]
+    }, {
+        POSITION: [1.5, 8, 1.2, 13, 6, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast]),
+            TYPE: defExports.blockTrap,
+            STAT_CALCULATOR: gunCalcNames.trap
+        }
+    }, {
+        POSITION: [10, 8, 1, 4, -6, 180, .5]
+    }, {
+        POSITION: [1.5, 8, 1.2, 13, -6, 180, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast]),
+            TYPE: defExports.blockTrap,
+            STAT_CALCULATOR: gunCalcNames.trap
+        }
+    }, {
+        POSITION: [10, 8, 1, 4, 6, 300, 0]
+    }, {
+        POSITION: [1.5, 8, 1.2, 13, 6, 300, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast]),
+            TYPE: defExports.blockTrap,
+            STAT_CALCULATOR: gunCalcNames.trap
+        }
+    }, {
+        POSITION: [10, 8, 1, 4, -6, 300, .5]
+    }, {
+        POSITION: [1.5, 8, 1.2, 13, -6, 300, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast]),
+            TYPE: defExports.blockTrap,
+            STAT_CALCULATOR: gunCalcNames.trap
+        }
+    }],
+    TURRETS: [{
+        POSITION: [6, 6.5, 0, 0, 361, 1],
+        TYPE: defExports.carbineAutoGun
+    }, {
+        POSITION: [6, 6.5, 0, 120, 361, 1],
+        TYPE: defExports.carbineAutoGun
+    }, {
+        POSITION: [6, 6.5, 0, 240, 361, 1],
+        TYPE: defExports.carbineAutoGun
+    }]
+};
+defExports.sidewinderAuto = {
+    LABEL: 'Sidewinder',
+    COLOR: 2,
+    BODY: {
+        FOV: 1.3
+    },
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [10, 11, -0.5, 14, 0, 0, 0]
+    }, {
+        POSITION: [21, 12, -1.1, 0, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.sidewind, g.more_damage]),
+            TYPE: defExports.snake,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }]
+};
+defExports.doomerMinion = {
+    PARENT: [defExports.minion],
+    LABEL: 'Doomer',
+    HITS_OWN_TYPE: 'hard',
+    BODY: {
+        FOV: 1.5,
+        SPEED: 2.5,
+        ACCELERATION: .5,
+        HEALTH: 30,
+        SHIELD: 5,
+        DAMAGE: 2,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .4
+    },
+    GUNS: [{
+        POSITION: [10, 11, -0.5, 14, 0, 0, 0]
+    }, {
+        POSITION: [21, 12, -1.1, 0, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.sidewind, g.more_damage]),
+            TYPE: defExports.boomSnake,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [12, 14, -1.1, 0, 0, 0, 0]
+    }]
+};
+defExports.doomerAuto = {
+    LABEL: 'Doomer',
+    COLOR: 2,
+    BODY: {
+        FOV: 1.5
+    },
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [10, 11, -0.5, 14, 0, 0, 0]
+    }, {
+        POSITION: [21, 12, -1.1, 0, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.sidewind, g.more_damage, g.faster, g.stronger]),
+            TYPE: defExports.boomSnake,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [12, 14, -1.1, 0, 0, 0, 0]
+    }]
+};
+defExports.TK6_Minion_7 = {
+    PARENT: [defExports.minion],
+    LABEL: "Tridoomer",
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 50,
+    BODY: {
+        FOV: 1.25,
+        SPEED: .5,
+        ACCELERATION: .2,
+        HEALTH: 1000,
+        SHIELD: 5,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'spinSlowly',
+    GUNS: [{
+        POSITION: [6, 5, -0.5, 7, 8, 60, 0]
+    }, {
+        POSITION: [6, 6, 1, 6, 8, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.missile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [6, 5, -0.5, 7, -8, 60, 0]
+    }, {
+        POSITION: [6, 6, 1, 6, -8, 60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.missile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [6, 5, -0.5, 7, 8, 180, 0]
+    }, {
+        POSITION: [6, 6, 1, 6, 8, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.missile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [6, 5, -0.5, 7, -8, 180, 0]
+    }, {
+        POSITION: [6, 6, 1, 6, -8, 180, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.missile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [6, 5, -0.5, 7, 8, -60, 0]
+    }, {
+        POSITION: [6, 6, 1, 6, 8, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.missile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [6, 5, -0.5, 7, -8, -60, 0]
+    }, {
+        POSITION: [6, 6, 1, 6, -8, -60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.pound, g.arty, g.arty, g.skim]),
+            TYPE: defExports.missile,
+            STAT_CALCULATOR: gunCalcNames.sustained
+        }
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 0, 60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.doomerMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, 0, 60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 0, 180, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.doomerMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, 0, 180, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 0, -60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.doomerMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, 0, -60, 0]
+    }],
+    TURRETS: [{
+        POSITION: [5, 9, 0, 0, 361, 1],
+        TYPE: defExports.sidewinderAuto
+    }, {
+        POSITION: [5, 9, 0, 120, 361, 1],
+        TYPE: defExports.sidewinderAuto
+    }, {
+        POSITION: [5, 9, 0, 240, 361, 1],
+        TYPE: defExports.sidewinderAuto
+    }, {
+        POSITION: [10, 0, 0, 0, 361, 1],
+        TYPE: defExports.doomerAuto
+    }]
+};
+defExports.sounderMinion2 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Sounder',
+    HITS_OWN_TYPE: 'hard',
+    BODY: {
+        FOV: 1.25,
+        SPEED: 2.5,
+        ACCELERATION: .5,
+        HEALTH: 30,
+        SHIELD: 5,
+        DAMAGE: 2,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .4
+    },
+    GUNS: [{
+        POSITION: [14, 7, .6, 7, 4.25, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.faster, g.faster, g.stronger]),
+            TYPE: defExports.swarm,
+            STAT_CALCULATOR: gunCalcNames.swarm
+        }
+    }, {
+        POSITION: [14, 7, .6, 7, -4.25, 0, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.faster, g.faster, g.stronger]),
+            TYPE: defExports.swarm,
+            STAT_CALCULATOR: gunCalcNames.swarm
+        }
+    }]
+};
+defExports.productionistMinion = {
+    PARENT: [defExports.minion],
+    LABEL: 'Productionist',
+    HITS_OWN_TYPE: 'hard',
+    BODY: {
+        FOV: 1.25,
+        SPEED: 2.5,
+        ACCELERATION: .5,
+        HEALTH: 30,
+        SHIELD: 5,
+        DAMAGE: 2,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .4
+    },
+    GUNS: [{
+        POSITION: [15, 8.64, 1, 0, 0, 0, 0]
+    }, {
+        POSITION: [11.5, 18, 0.6, 0, 0, 0, 0]
+    }, {
+        POSITION: [3, 10.8, 1, 15, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }]
+};
+defExports.flankProductionistTurret = {
+    LABEL: 'Flank Productionist',
+    STAT_NAMES: statNames.swarm,
+    COLOR: 2,
+    BODY: {
+        ACCELERATION: base.ACCEL * 0.8,
+        FOV: base.FOV * 1.2,
+    },
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [15, 8.64, 1, 0, 0, 0, 0]
+    }, {
+        POSITION: [11.5, 18, 0.6, 0, 0, 0, 0]
+    }, {
+        POSITION: [3, 10.8, 1, 15, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [15, 8.64, 1, 0, 0, 120, 0]
+    }, {
+        POSITION: [11.5, 18, 0.6, 0, 0, 120, 0]
+    }, {
+        POSITION: [3, 10.8, 1, 15, 0, 120, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [15, 8.64, 1, 0, 0, -120, 0]
+    }, {
+        POSITION: [11.5, 18, 0.6, 0, 0, -120, 0]
+    }, {
+        POSITION: [3, 10.8, 1, 15, 0, -120, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }]
+};
+defExports.TK6_Minion_8 = {
+    PARENT: [defExports.minion],
+    LABEL: "Triproductionist",
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 50,
+    BODY: {
+        FOV: 1.25,
+        SPEED: .5,
+        ACCELERATION: .2,
+        HEALTH: 1000,
+        SHIELD: 5,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'spinSlowly',
+    GUNS: [{
+        POSITION: [2, 1.75, 1, 8, 0, 60, 0]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, 0, 60, 0]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, 3.2, 60, .5]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, 3.2, 60, .5]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, 3.2, 60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, -3.2, 60, .5]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, -3.2, 60, .5]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, -3.2, 60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, 0, 180, 0]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, 0, 180, 0]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, 3.2, 180, .5]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, 3.2, 180, .5]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, 3.2, 180, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, -3.2, 180, .5]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, -3.2, 180, .5]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, -3.2, 180, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, 0, -60, 0]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, 0, -60, 0]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, 3.2, -60, .5]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, 3.2, -60, .5]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, 3.2, -60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [2, 1.75, 1, 8, -3.2, -60, .5]
+    }, {
+        POSITION: [1, 2.25, -1.2, 7.75, -3.2, -60, .5]
+    }, {
+        POSITION: [.5, 2.25, 1, 9.6, -3.2, -60, .5],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.swarm, g.productionist, g.stronger, g.stronger]),
+            TYPE: defExports.swarmMinion
+        }
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 8.5, 60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 8.5, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.productionistMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.9, 7, 1, 5.6, 8.5, 60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, -8.5, 60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, -8.5, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.sounderMinion2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.9, 7, 1, 5.6, -8.5, 60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 8.5, 180, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 8.5, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.productionistMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.9, 7, 1, 5.6, 8.5, 180, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, -8.5, 180, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, -8.5, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.sounderMinion2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.9, 7, 1, 5.6, -8.5, 180, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 8.5, -60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 8.5, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.productionistMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.9, 7, 1, 5.6, 8.5, -60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, -8.5, -60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, -8.5, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.sounderMinion2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.9, 7, 1, 5.6, -8.5, -60, 0]
+    }],
+    TURRETS: [{
+        POSITION: [4, 10, 0, 0, 195, 1],
+        TYPE: [defExports.cruiserAutoGun, {COLOR: 2}]
+    }, {
+        POSITION: [4, 10, 0, 120, 195, 1],
+        TYPE: [defExports.cruiserAutoGun, {COLOR: 2}]
+    }, {
+        POSITION: [4, 10, 0, -120, 195, 1],
+        TYPE: [defExports.cruiserAutoGun, {COLOR: 2}]
+    }, {
+        POSITION: [10, 0, 0, 0, 361, 1],
+        TYPE: defExports.flankProductionistTurret
+    }]
+};
+defExports.railgunMinion2 = {
+    PARENT: [defExports.minion],
+    LABEL: 'Railgun Minion',
+    HITS_OWN_TYPE: 'hard',
+    BODY: {
+        FOV: 1.5,
+        SPEED: 2.5,
+        ACCELERATION: .5,
+        HEALTH: 30,
+        SHIELD: 5,
+        DAMAGE: 2,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .4
+    },
+    GUNS: [{
+        POSITION: [35, 1.8, 1.01, 0, 5, 0, 0]
+    }, {
+        POSITION: [35, 1.8, 1.01, 0, -5, 0, 0]
+    }, {
+        POSITION: [.9, 8, 1.01, 12, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun, g.fake]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [.9, 8, 1.01, 16, 0, 0, .025],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun, g.fake]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [.9, 8, 1.01, 20, 0, 0, .05],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun, g.fake]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [.9, 8, 1.01, 24, 0, 0, .075],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun, g.fake]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [.9, 8, 1.01, 28, 0, 0, .1],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun, g.fake]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [.9, 8, 1.01, 32, 0, 0, .125],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun, g.fake]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [.9, 8, 1.01, 8, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.assassin, g.railgun]),
+            WAIT_TO_CYCLE: true,
+            TYPE: defExports.bullet
+        }
+    }]
+};
+defExports.railgunMKIIMinion = {
+    PARENT: [defExports.minion],
+    LABEL: 'Railgun MK-II',
+    HITS_OWN_TYPE: 'hard',
+    BODY: {
+        FOV: 1.5,
+        SPEED: 2.5,
+        ACCELERATION: .5,
+        HEALTH: 30,
+        SHIELD: 5,
+        DAMAGE: 2,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .4
+    },
+    GUNS: [{
+        POSITION: [1, 8, 1.01, 10, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.slow, g.half_range, g.half_reload, g.less_power, g.less_power, g.less_power]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [1, 8, 1.01, 15, 0, 0, .1],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.half_range, g.half_reload, g.less_power, g.less_power]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [1, 8, 1.01, 20, 0, 0, .2],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.more_speed, g.half_range, g.half_reload, g.less_power, g.less_power, g.less_power]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [1, 8, 1.01, 25, 0, 0, .3],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.more_speed, g.more_speed, g.half_range, g.half_reload, g.less_power, g.less_power]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [27, 2, 1, 0, 4, 0, 0]
+    }, {
+        POSITION: [27, 2, 1, 0, -4, 0, 0]
+    }]
+};
+defExports.railgunMKIIAuto = {
+    LABEL: "Railgun MK-II",
+    COLOR: 2,
+    BODY: {
+        FOV: 1.5
+    },
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [1, 8, 1.01, 10, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.more_speed, g.half_range, g.half_reload, g.less_power, g.less_power, g.less_power, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [1, 8, 1.01, 15, 0, 0, .1],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.more_speed, g.more_speed, g.half_range, g.half_reload, g.less_power, g.less_power, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [1, 8, 1.01, 20, 0, 0, .2],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.more_speed, g.more_speed, g.more_speed, g.half_range, g.half_reload, g.less_power, g.less_power, g.less_power, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [1, 8, 1.01, 25, 0, 0, .3],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.more_speed, g.more_speed, g.more_speed, g.more_speed, g.half_range, g.half_reload, g.less_power, g.less_power, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [27, 2, 1, 0, 4, 0, 0]
+    }, {
+        POSITION: [27, 2, 1, 0, -4, 0, 0]
+    }]
+};
+defExports.TK6_Minion_9 = {
+    PARENT: [defExports.minion],
+    LABEL: "Trirailgun MK-II",
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 50,
+    BODY: {
+        FOV: 1.5,
+        SPEED: .5,
+        ACCELERATION: .2,
+        HEALTH: 1000,
+        SHIELD: 5,
+        DAMAGE: 5,
+        RESIST: 1,
+        PENETRATION: 1,
+        DENSITY: .5,
+        RANGE: 150
+    },
+    FACING_TYPE: 'spinSlowly',
+    GUNS: [{
+        POSITION: [3.15, 5.25, 1, 9.3, 7.5, 60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 7.5, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.railgunMinion2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, 7.5, 60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, -7.5, 60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, -7.5, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.railgunMKIIMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, -7.5, 60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 7.5, 180, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 7.5, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.railgunMinion2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, 7.5, 180, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, -7.5, 180, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, -7.5, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.railgunMKIIMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, -7.5, 180, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, 7.5, -60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, 7.5, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.railgunMinion2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, 7.5, -60, 0]
+    }, {
+        POSITION: [3.15, 5.25, 1, 9.3, -7.5, -60, 0]
+    }, {
+        POSITION: [1.5, 7.45, 1, 12.1, -7.5, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.one_third_reload, g.fast_launch, g.bit_smaller]),
+            TYPE: defExports.railgunMKIIMinion,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [5.9, 7, 1, 4.6, -7.5, -60, 0]
+    }],
+    TURRETS: [{
+        POSITION: [3.5, 13, 0, 0, 190, 1],
+        TYPE: [defExports.sniperAutoGun, {COLOR: 2}]
+    }, {
+        POSITION: [3.5, 13, 0, 120, 190, 1],
+        TYPE: [defExports.sniperAutoGun, {COLOR: 2}]
+    }, {
+        POSITION: [3.5, 13, 0, -120, 190, 1],
+        TYPE: [defExports.sniperAutoGun, {COLOR: 2}]
+    }, {
+        POSITION: [6, 8, 0, 60, 190, 0],
+        TYPE: defExports.railgunMKIIAuto
+    }, {
+        POSITION: [6, 8, 0, 180, 190, 0],
+        TYPE: defExports.railgunMKIIAuto
+    }, {
+        POSITION: [6, 8, 0, -60, 190, 0],
+        TYPE: defExports.railgunMKIIAuto
+    }, {
+        POSITION: [6, 6, 0, 0, 361, 1],
+        TYPE: defExports.railgunMKIIAuto
+    }, {
+        POSITION: [6, 6, 0, 120, 361, 1],
+        TYPE: defExports.railgunMKIIAuto
+    }, {
+        POSITION: [6, 6, 0, -120, 361, 1],
+        TYPE: defExports.railgunMKIIAuto
+    }]
+};
+defExports.dualConstructAuto = {
+    LABEL: '',
+    BODY: {
+        FOV: 1.5
+    },
+    COLOR: 16,
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [17, 18, 1, 0, 0, 60, 0]
+    }, {
+        POSITION: [2, 18, 1.2, 17, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast, g.no_recoil]),
+            TYPE: defExports.blockTrap
+        }
+    }, {
+        POSITION: [17, 18, 1, 0, 0, 300, 0]
+    }, {
+        POSITION: [2, 18, 1.2, 17, 0, 300, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.trap, g.block, g.construct, g.half_reload, g.fast, g.no_recoil]),
+            TYPE: defExports.blockTrap
+        }
+    }]
+};
+defExports.OPPredatorAutoGun3 = {
+    LABEL: '',
+    BODY: {
+        FOV: 1.8
+    },
+    COLOR: 2,
+    CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster'],
+    GUNS: [{
+        POSITION: [22, 3, 1, 0, 0, 0, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.hunter2, g.hunter2, g.hunter2, g.hunter2, g.hunter2, g.hunter2, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [20.5, 5.5, 1, 0, 0, 0, .11],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.hunter2, g.hunter2, g.hunter2, g.hunter2, g.hunter2, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [19, 8, 1, 0, 0, 0, .22],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.hunter2, g.hunter2, g.hunter2, g.hunter2, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [17.5, 10.5, 1, 0, 0, 0, .33],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.hunter2, g.hunter2, g.hunter2, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [16, 13, 1, 0, 0, 0, .44],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.hunter2, g.hunter2, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [14.5, 15.5, 1, 0, 0, 0, .55],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.hunter2, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }, {
+        POSITION: [13, 18, 1, 0, 0, 0, .66],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.basic, g.sniper, g.hunter, g.preda, g.more_speed, g.half_reload, g.less_reload, g.no_recoil]),
+            TYPE: defExports.bullet
+        }
+    }]
+};
+defExports.triangleBossTier6 = {
+    PARENT: [defExports.genericTank],
+    LABEL: "TK-6",
+    DANGER: 9,
+    SHAPE: 3,
+    COLOR: 2,
+    SIZE: 150,
+    BOSS_TIER_TYPE: 2,
+    LEVEL: 60,
+    VALUE: 59212,
+    STAT_NAMES: statNames.generic,
+    BODY: {
+        FOV: .85,
+        SPEED: 1,
+        ACCELERATION: .1,
+        HEALTH: 5000,
+        DAMAGE: 6,
+        REGEN: .015
+    },
+    FACING_TYPE: 'spinSlowly3',
+    GUNS: [{
+        POSITION: [4, 4, 1, 8.3, 0, -60, 0]
+    }, {
+        POSITION: [1, 5, 1, 12, 0, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size, g.bigger]),
+            TYPE: defExports.TK6_Minion_9,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 1
+        }
+    }, {
+        POSITION: [6.5, 4.75, 1, 4.6, 0, -60, 0]
+    }, {
+        POSITION: [4, 4, 1, 8.3, 0, 60, 0]
+    }, {
+        POSITION: [1, 5, 1, 12, 0, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size, g.bigger]),
+            TYPE: defExports.TK6_Minion_8,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 1
+        }
+    }, {
+        POSITION: [6.5, 4.75, 1, 4.6, 0, 60, 0]
+    }, {
+        POSITION: [4, 4, 1, 8.3, 0, 180, 0]
+    }, {
+        POSITION: [1, 5, 1, 12, 0, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size, g.bigger]),
+            TYPE: defExports.TK6_Minion_7,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 1
+        }
+    }, {
+        POSITION: [6.5, 4.75, 1, 4.6, 0, 180, 0]
+    }, {
+        POSITION: [2.2, 2.2, 1, 8, 4.85, -60, 0]
+    }, {
+        POSITION: [.8, 3.3, 1, 10.1, 4.85, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size]),
+            TYPE: defExports.TK6_Minion_6,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.3, 3.08, 1, 5.1, 4.85, -60, 0]
+    }, {
+        POSITION: [2.2, 2.2, 1, 8, -4.85, -60, 0]
+    }, {
+        POSITION: [.8, 3.3, 1, 10.1, -4.85, -60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size]),
+            TYPE: defExports.TK6_Minion_5,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.3, 3.08, 1, 5.1, -4.85, -60, 0]
+    }, {
+        POSITION: [2.2, 2.2, 1, 8, 4.85, 60, 0]
+    }, {
+        POSITION: [.8, 3.3, 1, 10.1, 4.85, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size]),
+            TYPE: defExports.TK6_Minion_4,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.3, 3.08, 1, 5.1, 4.85, 60, 0]
+    }, {
+        POSITION: [2.2, 2.2, 1, 8, -4.85, 60, 0]
+    }, {
+        POSITION: [.8, 3.3, 1, 10.1, -4.85, 60, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size]),
+            TYPE: defExports.TK6_Minion_3,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.3, 3.08, 1, 5.1, -4.85, 60, 0]
+    }, {
+        POSITION: [2.2, 2.2, 1, 8, 4.85, 180, 0]
+    }, {
+        POSITION: [.8, 3.3, 1, 10.1, 4.85, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size]),
+            TYPE: defExports.TK6_Minion_2,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.3, 3.08, 1, 5.1, 4.85, 180, 0]
+    }, {
+        POSITION: [2.2, 2.2, 1, 8, -4.85, 180, 0]
+    }, {
+        POSITION: [.8, 3.3, 1, 10.1, -4.85, 180, 0],
+        PROPERTIES: {
+            SHOOT_SETTINGS: combineStats([g.factory, g.half_reload, g.fast_launch, g.double_size]),
+            TYPE: defExports.TK6_Minion_1,
+            STAT_CALCULATOR: gunCalcNames.drone,
+            AUTOFIRE: true,
+            SYNCS_SKILLS: true,
+            MAX_CHILDREN: 2
+        }
+    }, {
+        POSITION: [4.3, 3.08, 1, 5.1, -4.85, 180, 0]
+    }],
+    TURRETS: [{
+        POSITION: [3.25, 13.25, 0, 0, 190, 1],
+        TYPE: [defExports.dualConstructAuto, {
+            LABEL: 'Dual Mega Trapper',
+            HAS_NO_RECOIL: true,
+            CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster']
+        }]
+    }, {
+        POSITION: [3.25, 13.25, 0, 120, 190, 1],
+        TYPE: [defExports.dualConstructAuto, {
+            LABEL: 'Dual Mega Trapper',
+            HAS_NO_RECOIL: true,
+            CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster']
+        }]
+    }, {
+        POSITION: [3.25, 13.25, 0, 240, 190, 1],
+        TYPE: [defExports.dualConstructAuto, {
+            LABEL: 'Dual Mega Trapper',
+            HAS_NO_RECOIL: true,
+            CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster']
+        }]
+    }, {
+        POSITION: [2.5, 4.2, 2, 60, 160, 1],
+        TYPE: defExports.assassinAutoGun
+    }, {
+        POSITION: [2.5, 4.2, -2, 60, 160, 1],
+        TYPE: defExports.assassinAutoGun
+    }, {
+        POSITION: [2.5, 4.2, 2, -60, 160, 1],
+        TYPE: defExports.assassinAutoGun
+    }, {
+        POSITION: [2.5, 4.2, -2, -60, 160, 1],
+        TYPE: defExports.assassinAutoGun
+    }, {
+        POSITION: [2.5, 4.2, 2, 180, 160, 1],
+        TYPE: defExports.assassinAutoGun
+    }, {
+        POSITION: [2.5, 4.2, -2, 180, 160, 1],
+        TYPE: defExports.assassinAutoGun
+    }, {
+        POSITION: [5.5, 8.25, 0, 0, 190, 1],
+        TYPE: [defExports.hexaCruiserAutoGun, {
+            CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster']
+        }]
+    }, { 
+        POSITION: [5.5, 8.25, 0, 120, 190, 1],
+        TYPE: [defExports.twinRailgunAuto, {
+            CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster']
+        }]
+    }, {
+        POSITION: [5.5, 8.25, 0, 240, 190, 1],
+        TYPE: [defExports.OPPredatorAutoGun3, {
+            CONTROLLERS: ['canRepel', 'onlyAcceptInArc', 'mapAltToFire', 'nearestDifferentMaster']
+        }]
+    }, {
+        POSITION: [4, 7.5, 9.25, 60, 190, 0],
+        TYPE: defExports.weirdDualAutoGun2
+    }, {
+        POSITION: [4, 7.5, -9.25, 60, 190, 0],
+        TYPE: defExports.weirdDualAutoGun2
+    }, {
+        POSITION: [4, 7.5, 9.25, 180, 190, 0],
+        TYPE: defExports.weirdDualAutoGun2
+    }, {
+        POSITION: [4, 7.5, -9.25, 180, 190, 0],
+        TYPE: defExports.weirdDualAutoGun2
+    }, {
+        POSITION: [4, 7.5, 9.25, -60, 190, 0],
+        TYPE: defExports.weirdDualAutoGun2
+    }, {
+        POSITION: [4, 7.5, -9.25, -60, 190, 0],
+        TYPE: defExports.weirdDualAutoGun2
+    }],
+	ON_DEFINED: function (self, entities, sockets, Entity) {
+		setTimeout(() => {
+			if (self.isAlive()) {
+				let x = self.x,
+					y = self.y;
+				setTimeout(() => {
+					let boss1 = new Entity({
+						x: x + 600,
+						y: y
+					});
+					boss1.team = self.team;
+					boss1.define(Class.tk1AI);
+					let boss2 = new Entity({
+						x: x - 600,
+						y: y
+					});
+					boss2.team = self.team;
+					boss2.define(Class.tk2AI);
+					let boss3 = new Entity({
+						x: x,
+						y: y + 600
+					});
+					boss3.team = self.team;
+					boss3.define(Class.tk3AI);
+					let boss4 = new Entity({
+						x: x,
+						y: y - 600
+					});
+					boss4.team = self.team;
+					boss4.define(Class.tk4AI);
+				}, 100);
+			}
+		}, 100);
+	}
+};
 defExports.twinMinigunAuto = {
     LABEL: 'Dual Minigun',
     BODY: {
@@ -189221,6 +190900,20 @@ defExports.tk5AI = {
     HITS_OWN_TYPE: 'hard',
     SKILL: setSkill(0, 5, 5, 6, 6, 6, 6, 1, 0, 0),
     BROADCAST_MESSAGE: 'A TK-5 has been defeated!'
+};
+defExports.tk6AI = {
+    PARENT: [defExports.triangleBossTier6],
+    TYPE: 'miniboss',
+    VARIES_IN_SIZE: true,
+    LEVEL: 45,
+    VALUE: 2e7,
+    CONTROLLERS: ['nearestDifferentMaster', 'minion'/*, 'fleeAtLowHealth'*/, 'canRepel'],
+    AI: {
+        NO_LEAD: true
+    },
+    HITS_OWN_TYPE: 'hard',
+    SKILL: setSkill(0, 5, 5, 6, 6, 6, 6, 1, 0, 0),
+    BROADCAST_MESSAGE: 'TK-6 will get its revenge...'
 };
 defExports.mk1AI = {
     PARENT: [defExports.squareBossTier1],
